@@ -24,12 +24,30 @@ The following external commands are required:
 - **[perplexity](https://github.com/mkasa/perplexity-cli)** (optional) - Alternative AI provider
 - **tgv** (optional) - Markdown viewer; when it is on PATH, `asc view` opens conversations with it instead of glow (`t` always opens tgv, `g` always opens glow)
 
+### macOS (Homebrew)
+
+```bash
+brew tap mkasa/tap && brew trust mkasa/tap && brew install mkasa/tap/asc
+```
+
+### Linux (mise)
+
+Prebuilt binaries for amd64 and arm64 (static, run on glibc 2.28+ / RHEL 8 and later)
+are attached to each [GitHub release](https://github.com/mkasa/asc/releases):
+
+```bash
+mise use -g github:mkasa/asc
+```
+
+The optional glow style file (`assets/ggpt_glow_style.json`) is not included in the
+binary packages; copy it to `~/.local/share/asc/` if you want it.
+
 ### From Source
 
 1. Make sure you have Go 1.21 or later installed
 2. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/asc.git
+   git clone https://github.com/mkasa/asc.git
    cd asc
    ```
 3. Build and install:
